@@ -580,19 +580,38 @@ const cardsDatabase = [
 // ---------- NATALE 2026 (card a tempo) ----------
 // Per ogni card scrivi: nome, rarità e URL. L'id si crea da solo.
 [
-  ['Nome 1',  'COMUNE',       'URL-1'],
-  ['Nome 2',  'COMUNE',       'URL-2'],
-  ['Nome 3',  'COMUNE',       'URL-3'],
-  ['Nome 4',  'COMUNE',       'URL-4'],
-  ['Nome 5',  'COMUNE',       'URL-5'],
-  ['Nome 6',  'COMUNE',       'URL-6'],
-  ['Nome 7',  'COMUNE',       'URL-6'],
-  ['Nome 8',  'COMUNE',       'URL-6'],
-  ['Dua Lipa',  'RARA',         'https://i.pinimg.com/1200x/a0/bc/88/a0bc8836834ffc17951508de89383fc7.jpg'],
-  ['Olivia Rodrigo',  'RARA',         'https://i.pinimg.com/736x/40/d3/12/40d3121618e1449e29c1d65d4098b849.jpg'],
+  ['Lookmhee',  'COMUNE',       'https://i.pinimg.com/1200x/a3/5c/e3/a35ce33c5ade27314ff2ca9e0759fd4e.jpg'],
+  ['Sonya',  'COMUNE',       'https://i.pinimg.com/1200x/c7/86/38/c7863835e1bc1cdbd3661f214f8ecf7c.jpg'],
+  ['Namtan',  'COMUNE',       'https://i.pinimg.com/736x/84/f6/63/84f66383f8bef4b8631a7d776555671e.jpg'],
+  ['Becky',  'COMUNE',       'https://i.pinimg.com/736x/d1/12/ba/d112bac58be451947a8463e39e6f3941.jpg'],
+  ['OomBam',  'COMUNE',       'https://i.pinimg.com/736x/53/a0/cc/53a0cc43c59bfb1bf6afc8679926133f.jpg'],
+  ['KaoJane',  'COMUNE',       'https://i.pinimg.com/736x/3d/c9/96/3dc996875e3f67b180e0a825e63e06b8.jpg'],
+  ['LenaMiu',  'COMUNE',       'https://i.pinimg.com/736x/c3/cc/35/c3cc352897cf138832da658ee16383a7.jpg'],
+  ['MilkLove',  'COMUNE',       'https://i.pinimg.com/1200x/eb/d3/36/ebd336bd1a126257579e4f71682a326b.jpg'],
+  ['PuifayPloy',  'COMUNE',       'https://i.pinimg.com/736x/70/03/d8/7003d84b93c2b263c8c1a8474356d781.jpg'],
+  ['LingOrm',  'COMUNE',       'https://i.pinimg.com/1200x/e3/14/80/e314805137fae2b2e571739328783a7d.jpg'],
+  ['FreenBecky',  'COMUNE',       'https://i.pinimg.com/736x/94/9f/3a/949f3afff81190c069134c4b1f809973.jpg'],
+  ['NamtanFilm',  'COMUNE',       'https://i.pinimg.com/736x/ba/3f/27/ba3f27901efabd592d4a67f6a2ed8b8c.jpg'],
+  ['LMSY',  'COMUNE',       'https://i.pinimg.com/1200x/cf/fc/4e/cffc4e09554c2378aec5b718cf427985.jpg'],
+  ['Sonya',  'COMUNE',       'https://i.pinimg.com/1200x/09/01/c7/0901c77933bd56eb05c1c4ad10ba9824.jpg'],
+  ['Lookmhee',  'COMUNE',       'https://i.pinimg.com/736x/93/14/78/93147848652ce03fd40d4c413cb99213.jpg'],
+  ['LMSY',  'COMUNE',       'https://i.pinimg.com/1200x/36/1b/f9/361bf9e948b6a180679e2e974c8904ed.jpg'],
+  ['Lisa',  'COMUNE',       'https://i.pinimg.com/736x/20/e3/4c/20e34c39148c0cbc72e0be42cbaaa89e.jpg'],
+  ['Jisoo',  'COMUNE',       'https://i.pinimg.com/736x/1f/46/09/1f4609d36e801d36bd74334269241a7e.jpg'],
+  ['Jennie',  'COMUNE',         'https://i.pinimg.com/736x/04/76/2c/04762c4f3e63ff73704228e164d04e02.jpg'],
+  ['Rosé',  'COMUNE',         'https://i.pinimg.com/736x/f7/4e/12/f74e1295973c4575093f3b7518d63c6f.jpg'],
+  ['Jisoo', 'COMUNE', 'https://i.pinimg.com/736x/fe/93/47/fe93478ddac47ea1728da973c8658d5b.jpg'],
+  ['Rosé', 'COMUNE', 'https://i.pinimg.com/736x/35/b3/84/35b38464717e16b25a133b4b2d7ae7a4.jpg'],
+  ['Lisa', 'COMUNE', 'https://i.pinimg.com/1200x/06/db/28/06db286db840cddb3a70da2f565f3894.jpg']
+  ['Jennie', 'COMUNE', 'https://i.pinimg.com/736x/18/f6/6b/18f66b30c5ff1b72036a04f814df7840.jpg'],
+  ['Lisa',  'RARA',       'https://i.pinimg.com/736x/f9/2f/cc/f92fcc061681cac1ea5084f1250f2458.jpg'],
+  ['Jisoo',  'RARA',       'https://i.pinimg.com/736x/30/5a/29/305a293204762e29948c94eb1e3d4522.jpg'],
   ['Jennie',  'RARA',         'https://i.pinimg.com/736x/16/b3/3a/16b33a0eab68e7a4092b639d2065319f.jpg'],
   ['Rosé',  'RARA',         'https://i.pinimg.com/1200x/d6/12/62/d61262f63cbfea3fceb14866eb6dfdc4.jpg'],
-  ['Blackpink', 'LEGGENDARIA',  'https://i.pinimg.com/736x/ee/22/8d/ee228def41a10804001b3a5c7b54a450.jpg']
+  ['Dua Lipa',  'LEGGENDARIA',         'https://i.pinimg.com/1200x/a0/bc/88/a0bc8836834ffc17951508de89383fc7.jpg'],
+  ['Olivia Rodrigo',  'LEGGENDARIA',         'https://i.pinimg.com/736x/40/d3/12/40d3121618e1449e29c1d65d4098b849.jpg'],
+  ['Blackpink', 'LEGGENDARIA',  'https://i.pinimg.com/736x/ee/22/8d/ee228def41a10804001b3a5c7b54a450.jpg'],
+  ['Blackpink', 'LEGGENDARIA',  'https://i.pinimg.com/736x/79/38/b7/7938b70ce63b043e93f535703f3ea60c.jpg']
 ].forEach(c => {
   const prezzi = { COMUNE: 50, RARA: 150, LEGGENDARIA: 500 };
   cardsDatabase.push({
