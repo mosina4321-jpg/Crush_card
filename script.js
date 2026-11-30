@@ -591,7 +591,7 @@ const cardsDatabase = [
   ['Dua Lipa',  'RARA',         'https://i.pinimg.com/1200x/a0/bc/88/a0bc8836834ffc17951508de89383fc7.jpg'],
   ['Olivia Rodrigo',  'RARA',         'https://i.pinimg.com/736x/40/d3/12/40d3121618e1449e29c1d65d4098b849.jpg'],
   ['Jennie',  'RARA',         'https://i.pinimg.com/736x/16/b3/3a/16b33a0eab68e7a4092b639d2065319f.jpg'],
-  ['Nome 10',  'RARA',         'URL-9'],
+  ['Rosé',  'RARA',         'https://i.pinimg.com/1200x/d6/12/62/d61262f63cbfea3fceb14866eb6dfdc4.jpg'],
   ['Blackpink', 'LEGGENDARIA',  'https://i.pinimg.com/736x/ee/22/8d/ee228def41a10804001b3a5c7b54a450.jpg']
 ].forEach(c => {
   const prezzi = { COMUNE: 50, RARA: 150, LEGGENDARIA: 500 };
