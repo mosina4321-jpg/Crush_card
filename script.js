@@ -158,7 +158,7 @@ const packsDatabase = [
     name: "The Body Pack ✝",
     price: 200,
     cover: "https://i.pinimg.com/736x/47/64/1f/47641f470e1247160231a8759c124448.jpg",
-       collectionId: ["thebody"],
+       collectionId: "thebody",
     cardCount: 3
   },
   {
