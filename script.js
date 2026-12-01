@@ -602,7 +602,7 @@ const cardsDatabase = [
   ['Rosé',  'COMUNE',         'https://i.pinimg.com/736x/f7/4e/12/f74e1295973c4575093f3b7518d63c6f.jpg'],
   ['Jisoo', 'COMUNE', 'https://i.pinimg.com/736x/fe/93/47/fe93478ddac47ea1728da973c8658d5b.jpg'],
   ['Rosé', 'COMUNE', 'https://i.pinimg.com/736x/35/b3/84/35b38464717e16b25a133b4b2d7ae7a4.jpg'],
-  ['Lisa', 'COMUNE', 'https://i.pinimg.com/1200x/06/db/28/06db286db840cddb3a70da2f565f3894.jpg']
+  ['Lisa', 'COMUNE', 'https://i.pinimg.com/1200x/06/db/28/06db286db840cddb3a70da2f565f3894.jpg'],
   ['Jennie', 'COMUNE', 'https://i.pinimg.com/736x/18/f6/6b/18f66b30c5ff1b72036a04f814df7840.jpg'],
   ['Lisa',  'RARA',       'https://i.pinimg.com/736x/f9/2f/cc/f92fcc061681cac1ea5084f1250f2458.jpg'],
   ['Jisoo',  'RARA',       'https://i.pinimg.com/736x/30/5a/29/305a293204762e29948c94eb1e3d4522.jpg'],
