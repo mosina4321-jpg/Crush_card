@@ -112,10 +112,10 @@ const collectionsDatabase = [
     coverImg: "https://i.pinimg.com/736x/b2/39/0a/b2390a12badc5f645c564ad93bda6af4.jpg"
   },
   {
-    id: 'xmas-2026',
-    title: 'Natale 2026 🎄',
-    description: 'Edizione limitata',
-    coverImg: 'https://i.pinimg.com/736x/23/14/03/231403c028e26c17749a90baa8675f17.jpg'
+    id: "xmas-2026",
+    title: "Natale 2026 🎄",
+    description: "Edizione limitata",
+    coverImg: "https://i.pinimg.com/736x/23/14/03/231403c028e26c17749a90baa8675f17.jpg"
   }
 ];
 
@@ -162,11 +162,11 @@ const packsDatabase = [
     cardCount: 3
   },
   {
-    id: 'pack-xmas',
-    name: 'Busta di Natale',
+    id: "pack-xmas",
+    name: "Busta di Natale",
     price: 200,
-    cover: 'https://i.pinimg.com/736x/34/3b/30/343b305ea6844d8f312b7454a3a9a31c.jpg',
-    collectionId: 'xmas-2026',
+    cover: "https://i.pinimg.com/736x/34/3b/30/343b305ea6844d8f312b7454a3a9a31c.jpg",
+    collectionId: "xmas-2026",
     cardCount: 3
   }
 ];
