@@ -612,7 +612,7 @@ const cardsDatabase = [
   ['Olivia Rodrigo',  'LEGGENDARIA',         'https://i.pinimg.com/736x/40/d3/12/40d3121618e1449e29c1d65d4098b849.jpg'],
   ['Blackpink', 'LEGGENDARIA',  'https://i.pinimg.com/736x/ee/22/8d/ee228def41a10804001b3a5c7b54a450.jpg'],
   ['Blackpink', 'LEGGENDARIA',  'https://i.pinimg.com/736x/79/38/b7/7938b70ce63b043e93f535703f3ea60c.jpg']
-].forEach(c => {
+].filter(Array.isArray).forEach(c => {
   const prezzi = { COMUNE: 50, RARA: 150, LEGGENDARIA: 500 };
   cardsDatabase.push({
     collectionId: 'xmas-2026',
