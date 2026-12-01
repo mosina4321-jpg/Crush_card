@@ -115,7 +115,7 @@ const collectionsDatabase = [
     id: 'xmas-2026',
     title: 'Natale 2026 🎄',
     description: 'Edizione limitata',
-    coverImg: 'INCOLLA-QUI-URL-COPERTINA'
+    coverImg: 'https://i.pinimg.com/736x/23/14/03/231403c028e26c17749a90baa8675f17.jpg'
   }
 ];
 
@@ -165,7 +165,7 @@ const packsDatabase = [
     id: 'pack-xmas',
     name: 'Busta di Natale',
     price: 200,
-    cover: 'INCOLLA-QUI-URL-BUSTA',
+    cover: 'https://i.pinimg.com/736x/34/3b/30/343b305ea6844d8f312b7454a3a9a31c.jpg',
     collectionId: 'xmas-2026',
     cardCount: 3
   }
